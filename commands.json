@@ -1,0 +1,385 @@
+[
+  {
+    "id": "open_app",
+    "phrases": [
+      "open {app}",
+      "launch {app}",
+      "start {app}"
+    ],
+    "executor": "OpenAppExecutor"
+  },
+  {
+    "id": "call_contact",
+    "phrases": [
+      "call {contact}",
+      "dial {contact}"
+    ],
+    "executor": "CallExecutor"
+  },
+  {
+    "id": "send_message",
+    "phrases": [
+      "message {contact}",
+      "send message to {contact}"
+    ],
+    "executor": "MessageExecutor"
+  },
+  {
+    "id": "set_volume",
+    "phrases": [
+      "set volume {level}",
+      "volume {level}"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "volume_up",
+    "phrases": [
+      "volume up",
+      "increase volume"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "volume_down",
+    "phrases": [
+      "volume down",
+      "decrease volume"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "go_home",
+    "phrases": [
+      "go home",
+      "home screen",
+      "go to home screen"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "go_back",
+    "phrases": [
+      "go back",
+      "back"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "silent_mode",
+    "phrases": [
+      "silent mode",
+      "turn on silent mode"
+    ],
+    "executor": "AudioModeExecutor"
+  },
+  {
+    "id": "normal_mode",
+    "phrases": [
+      "normal mode",
+      "turn off silent mode"
+    ],
+    "executor": "AudioModeExecutor"
+  },
+  {
+    "id": "mute_phone",
+    "phrases": [
+      "mute phone",
+      "mute"
+    ],
+    "executor": "AudioModeExecutor"
+  },
+  {
+    "id": "do_not_disturb",
+    "phrases": [
+      "do not disturb",
+      "turn on do not disturb",
+      "dnd"
+    ],
+    "executor": "AudioModeExecutor"
+  },
+  {
+    "id": "again",
+    "phrases": [
+      "again",
+      "repeat command",
+      "do again"
+    ],
+    "executor": "VoiceControlExecutor"
+  },
+  {
+    "id": "speak_again",
+    "phrases": [
+      "speak again",
+      "repeat that"
+    ],
+    "executor": "VoiceControlExecutor"
+  },
+  {
+    "id": "message_text",
+    "phrases": [
+      "message {text} to {contact}",
+      "send {text} to {contact}",
+      "send message {text} to {contact}"
+    ],
+    "executor": "MessageExecutor"
+  },
+  {
+    "id": "set_alarm",
+    "phrases": [
+      "set alarm {hour}",
+      "set alarm {hour} {minute}",
+      "alarm {hour}",
+      "alarm {hour} {minute}"
+    ],
+    "executor": "AlarmExecutor"
+  },
+  {
+    "id": "stop_listening",
+    "phrases": [
+      "stop listening",
+      "stop jarvis",
+      "sleep jarvis"
+    ],
+    "executor": "VoiceControlExecutor"
+  },
+  {
+    "id": "set_reminder",
+    "phrases": [
+      "remind me to {task} in {minutes} minute",
+      "remind me to {task} in {minutes} minutes",
+      "remind me to {task} after {minutes} minutes"
+    ],
+    "executor": "ReminderExecutor"
+  },
+  {
+    "id": "current_time",
+    "phrases": [
+      "what time is it",
+      "what time now",
+      "what's the time",
+      "current time",
+      "time kya hua hai abhi",
+      "kitne baje hai abhi",
+      "time now"
+    ],
+    "executor": "SystemInfoExecutor"
+  },
+  {
+    "id": "current_date",
+    "phrases": [
+      "today date",
+      "aaj kaun sa din hai",
+      "current date"
+    ],
+    "executor": "SystemInfoExecutor"
+  },
+  {
+    "id": "battery_status",
+    "phrases": [
+      "battery percentage",
+      "battery level"
+    ],
+    "executor": "SystemInfoExecutor"
+  },
+  {
+    "id": "flashlight_on",
+    "phrases": [
+      "turn on flashlight",
+      "torch on"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "flashlight_off",
+    "phrases": [
+      "turn off flashlight",
+      "torch off"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "wifi_on",
+    "phrases": [
+      "turn on wi-fi",
+      "wi-fi on"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "wifi_off",
+    "phrases": [
+      "turn off wi-fi",
+      "wi-fi off"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "set_brightness",
+    "phrases": [
+      "set brightness {level}",
+      "brightness {level}"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "brightness_low",
+    "phrases": [
+      "brightness low"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "brightness_medium",
+    "phrases": [
+      "brightness medium"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "brightness_high",
+    "phrases": [
+      "brightness high"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "hotspot",
+    "phrases": [
+      "hotspot on",
+      "turn on hotspot"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "bluetooth",
+    "phrases": [
+      "bluetooth settings",
+      "turn on bluetooth"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "airplane_mode",
+    "phrases": [
+      "airplane mode",
+      "aeroplane mode",
+      "turn on airplane mode",
+      "turn on aeroplane mode"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "battery_saver",
+    "phrases": [
+      "battery saver",
+      "power saving mode",
+      "turn on battery saver"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "super_power_saving",
+    "phrases": [
+      "super power saving",
+      "ultra power saving"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "eye_comfort",
+    "phrases": [
+      "eye comfort mode",
+      "i comfort mode",
+      "blue light filter",
+      "night display"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "lock_screen",
+    "phrases": [
+      "lock screen",
+      "lock phone"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id": "screenshot",
+    "phrases": [
+      "take screenshot",
+      "screenshot",
+      "capture screen"
+    ],
+    "executor": "DeviceControlExecutor"
+  },
+  {
+    "id":"play_music",
+    "phrases":["play music","resume music"],
+    "executor":"DeviceControlExecutor"
+  },
+  {
+    "id":"pause_music",
+    "phrases":["pause music","stop music"],
+    "executor":"DeviceControlExecutor"
+  },
+  {
+    "id":"toggle_music",
+    "phrases":["play pause music","toggle music"],
+    "executor":"DeviceControlExecutor"
+  },
+  {
+    "id":"search_web",
+    "phrases":[
+      "search {query}",
+      "google {query}"
+    ],
+    "executor":"SearchExecutor"
+  },
+  {
+    "id":"type_text",
+    "phrases":[
+      "type {text}",
+      "write {text}"
+    ],
+    "executor":"TypeExecutor"
+  },
+  {
+    "id": "swipe_direction",
+    "phrases": [
+      "swipe {direction}"
+    ],
+    "executor": "TouchExecutor"
+  },
+  {
+    "id": "scroll_direction",
+    "phrases": [
+      "scroll {direction}"
+    ],
+    "executor": "TouchExecutor"
+  },
+  {
+    "id": "tap_text",
+    "phrases": [
+      "tap {text}",
+      "click {text}",
+      "{text} per daba",
+      "{text} daba",
+      "{text} dava"
+    ],
+    "executor": "TouchExecutor"
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+]
